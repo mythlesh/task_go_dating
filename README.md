@@ -21,7 +21,7 @@ The app loads data from cache first (so it's fast), then fetches fresh data from
 
 - **Cache loading**: App shows "Loading from cache..." and displays data immediately
 - **Network refresh**: Shows "Fetching from network..." as it gets fresh data
-- **Error handling**: 10% chance of network failure - shows error with retry button
+- **Error handling**: very few chance of network failure - shows error with retry button
 - **Pull to refresh**: Swipe down to manually refresh
 - **Status indicators**: App bar shows current state (orange=loading, green=success, red=error)
 
